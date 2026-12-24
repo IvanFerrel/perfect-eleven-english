@@ -17,12 +17,23 @@ English, with **subtitles for the Japanese announcer**.
 - All 375 player names, the team names, title logo, cup bracket and referee names are in English.
 - **Small English subtitles for the announcer**, drawn by the game itself: coin toss, plays, goals, fouls and cards,
   penalties, score and time, team names, and the 73 players he can name. No special emulator is needed.
-- The subtitles can be turned off: SUBTITLES in OPTIONS, or SUBS in SOUND before a match. The battery save remembers it.
-- World Series standings show full team names, 6 teams a page over 4 pages.
-- The original game's two secret codes are remembered in the battery save, and reaching the Special Game unlocks
-  ALL STARS for good.
 
 Note: the voices are still in Japanese.
+
+## Quality of life
+
+Small extras that the original game does not have:
+
+- **Subtitles ON/OFF**: SUBTITLES in OPTIONS, or SUBS in SOUND before a match. The battery save remembers your choice.
+- **Secret codes are saved**: enter each one only once. In the original they are lost when you turn the console off.
+- **A message on the title screen** says which code went in.
+- **Top condition can be turned off** by entering its code again.
+- **ALL STARS for good**: reaching the Special Game in the World Series unlocks the team, with no code.
+- **World Series standings** with full team names, 6 teams a page over 4 pages.
+
+| Subtitles in OPTIONS | Subtitles in SOUND |
+|---|---|
+| ![Options](screenshots/04_options.png) | ![Sound menu](screenshots/13_sound_menu.png) |
 
 ## Download and patching
 
@@ -52,6 +63,10 @@ This patch remembers them, so you enter each one only once.
 | B, B, X, X, A, Y, A, Y, Right, Left, X | ALL STARS can be picked in Open Game and P.K., and the Asian League lets you pick any team |
 | Up, Up, Down, Down, Left, Right, Left, Right, B, A | Open Game only: every player on both teams is in top condition. Enter it again to turn it off |
 
+| ALL STARS | Top condition | All smiling faces in LINEUP |
+|---|---|---|
+| ![All Stars unlocked](screenshots/14_code_all_stars.png) | ![Top condition on](screenshots/15_code_condition.png) | ![Lineup](screenshots/16_lineup.png) |
+
 ## Known issues
 
 - **Not tested on a real console.** If you try it on one, please open an [issue](../../issues) and say how it went.
@@ -75,9 +90,9 @@ This patch remembers them, so you enter each one only once.
 |---|---|
 | ![Menu](screenshots/02_menu.png) | ![Team select](screenshots/03_team.png) |
 | ![Coin toss](screenshots/10_coin_toss.png) | ![Shot](screenshots/11_shot.png) |
-| ![Options](screenshots/04_options.png) | ![Tactics](screenshots/05_tactics.png) |
-| ![Name editor](screenshots/06_names.png) | ![World Series standings](screenshots/07_standings.png) |
-| ![Cup bracket](screenshots/08_bracket.png) | ![Training](screenshots/09_training.png) |
+| ![Tactics](screenshots/05_tactics.png) | ![Name editor](screenshots/06_names.png) |
+| ![World Series standings](screenshots/07_standings.png) | ![Cup bracket](screenshots/08_bracket.png) |
+| ![Training](screenshots/09_training.png) | |
 
 The original Japanese title screen:
 

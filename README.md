@@ -42,13 +42,23 @@ Small extras that the original game does not have:
 - **World Series standings** with full team names, 6 teams a page over 4 pages.
 - **The tactic in use on screen** (v1.9.1): after you press L, ALL ATTACK, ALL DEFEND, COUNTER or OFFSIDE shows in yellow
   over your player's name until it runs out.
-- **Asian League ending** (v1.9.1): the players in the picture wear your team's colors, whatever team you win with.
 
 | Subtitles in OPTIONS | Subtitles in SOUND |
 |---|---|
 | ![Options](screenshots/04_options.png) | ![Sound menu](screenshots/13_sound_menu.png) |
-| **Tactic in use** | **Asian League ending** |
-| ![All Attack label](screenshots/23_tactic_label.png) | ![Ending as Mexico](screenshots/24_league_ending.png) |
+| **Tactic in use** | |
+| ![All Attack label](screenshots/23_tactic_label.png) | |
+
+## Konami's bug, fixed
+
+The original game has a bug in the Asian League ending. A secret code lets any team play the league, but the ending
+picture only has colors for the six Asian teams. Win with any other team and the players come out with wrong colors, such
+as yellow skin and red hair. Since v1.9.1 this patch fixes it: the players wear your team's colors, whatever team you
+win with.
+
+| Original Japanese game, winning as Mexico | This patch, winning as Mexico |
+|---|---|
+| ![Wrong colors in the original](screenshots/25_league_ending_original.png) | ![Mexico's colors](screenshots/24_league_ending.png) |
 
 ## Download and patching
 

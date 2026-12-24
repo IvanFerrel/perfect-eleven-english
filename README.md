@@ -7,9 +7,9 @@
 Fan patch that translates **Jikkyou World Soccer: Perfect Eleven** (Konami, 1994, Super Famicom) into American
 English, with **subtitles for the Japanese announcer**.
 
-| Intro | Title | Goal, with subtitles |
-|---|---|---|
-| ![Dedicated to all soccer fans.](screenshots/17_intro.png) | ![Title](screenshots/01_title.png) | ![Hat trick](screenshots/12_hat_trick.png) |
+| Intro | Title |
+|---|---|
+| ![Dedicated to all soccer fans.](screenshots/17_intro.png) | ![Title](screenshots/01_title.png) |
 
 ## Features
 
@@ -22,11 +22,13 @@ Note: the voices are still in Japanese.
 
 ## The subtitles in action
 
-| Coin toss | In play | Shot |
-|---|---|---|
-| ![And what do you know, snow!](screenshots/18_sub_snow.png) | ![He gets past!](screenshots/19_sub_play.png) | ![Santato! He shoots!](screenshots/11_shot.png) |
-| **Goal** | **Replay** | **Penalties** |
-| ![They're jumping for joy!](screenshots/20_sub_joy.png) | ![Let's see it again.](screenshots/21_sub_replay.png) | ![Sudden death!](screenshots/22_sub_penalties.png) |
+| Goal | Shot |
+|---|---|
+| ![Carlos! Hat trick!](screenshots/12_hat_trick.png) | ![Santato! He shoots!](screenshots/11_shot.png) |
+| **Coin toss** | **In play** |
+| ![And what do you know, snow!](screenshots/18_sub_snow.png) | ![He gets past!](screenshots/19_sub_play.png) |
+| **Celebration** | **Penalties** |
+| ![They're jumping for joy!](screenshots/20_sub_joy.png) | ![Sudden death!](screenshots/22_sub_penalties.png) |
 
 ## Quality of life
 
@@ -97,7 +99,7 @@ This patch remembers them, so you enter each one only once.
 | | |
 |---|---|
 | ![Menu](screenshots/02_menu.png) | ![Team select](screenshots/03_team.png) |
-| ![Coin toss](screenshots/10_coin_toss.png) | ![Tactics](screenshots/05_tactics.png) |
+| ![Replay](screenshots/21_sub_replay.png) | ![Tactics](screenshots/05_tactics.png) |
 | ![Name editor](screenshots/06_names.png) | ![World Series standings](screenshots/07_standings.png) |
 | ![Cup bracket](screenshots/08_bracket.png) | ![Training](screenshots/09_training.png) |
 

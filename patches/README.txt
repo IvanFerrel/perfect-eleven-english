@@ -1,10 +1,19 @@
-Jikkyou World Soccer - Perfect Eleven (English) v1.9
+Jikkyou World Soccer - Perfect Eleven (English) v1.9.1
 Unofficial American English fan translation of Jikkyou World Soccer: Perfect Eleven (SNES, Konami, 1994).
 
 All on-screen text is in English: menus, messages, team descriptions, briefings, controls help, player names
 (ALL CAPS), the title logo, team-name plates, the cup bracket, referee names and the intro line. The announcer
 still speaks Japanese, with small English subtitles. To hide them, set SUBTITLES to OFF in OPTIONS, or SUBS to OFF in
 SOUND before a match; the save (.srm) remembers it.
+
+CHANGES IN v1.9.1
+- Tactics: after you press L, the tactic in use (ALL ATTACK, ALL DEFEND, COUNTER, OFFSIDE) shows in yellow over your
+  player's name until it runs out.
+- Subtitles for throw-ins, corners, goal kicks and goals now come up as the announcer speaks, not after the banner.
+- Two shouts that had no subtitle now do.
+- Asian League ending: the players in the picture wear your team's colors with any team (non-Asian teams showed wrong
+  colors).
+- Save screen: saving over a slot no longer leaves garbage in its text when all three slots are in use.
 
 CHANGES IN v1.9
 - Small English subtitles for the Japanese announcer: coin toss, plays, goals, fouls and cards, penalties, score and
@@ -19,7 +28,7 @@ HIGHLIGHTS
   katakana names a page over 3; the long English names needed the room, as in the US version).
 
 APPLYING THE PATCH
-Apply perfect11_en_v1.9.bps with any BPS patcher (Floating IPS / flips, beat, or Rom Patcher JS) to:
+Apply perfect11_en_v1.9.1.bps with any BPS patcher (Floating IPS / flips, beat, or Rom Patcher JS) to:
   Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc   (No-Intro name, no copier header)
   size   2097152 bytes
   CRC32  16D71685
@@ -27,8 +36,8 @@ Apply perfect11_en_v1.9.bps with any BPS patcher (Floating IPS / flips, beat, or
   SHA-1  533fc018b897149f0b03d34646bfc9b9087380eb
 Result (4 MB, expanded):
   size   4194304 bytes
-  CRC32  2B7E52AE
-  SHA-1  515dc85afc179fb747894af7033f42eef9b6f326
+  CRC32  D837D490
+  SHA-1  40abe6439d4a1d5ef239361d99390c6be5c85201
 The patcher refuses any other dump (the BPS file checks the source CRC32).
 
 TESTED IN

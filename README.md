@@ -40,24 +40,29 @@ Small extras that the original game does not have:
 - **Top condition can be turned off** by entering its code again.
 - **ALL STARS for good**: reaching the Special Game in the World Series unlocks the team, with no code.
 - **World Series standings** with full team names, 6 teams a page over 4 pages.
+- **The tactic in use on screen** (v1.9.1): after you press L, ALL ATTACK, ALL DEFEND, COUNTER or OFFSIDE shows in yellow
+  over your player's name until it runs out.
+- **Asian League ending** (v1.9.1): the players in the picture wear your team's colors, whatever team you win with.
 
 | Subtitles in OPTIONS | Subtitles in SOUND |
 |---|---|
 | ![Options](screenshots/04_options.png) | ![Sound menu](screenshots/13_sound_menu.png) |
+| **Tactic in use** | **Asian League ending** |
+| ![All Attack label](screenshots/23_tactic_label.png) | ![Ending as Mexico](screenshots/24_league_ending.png) |
 
 ## Download and patching
 
 Download the zip from [Releases](../../releases) or take the files from the `patches` folder. No game is provided.
 
 1. You need `Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc` (No-Intro, no copier header).
-2. Apply `perfect11_en_v1.9.bps` with Floating IPS (flips), beat or Rom Patcher JS. Always patch the original Japanese
+2. Apply `perfect11_en_v1.9.1.bps` with Floating IPS (flips), beat or Rom Patcher JS. Always patch the original Japanese
    ROM, not one already patched.
 3. Use an accurate emulator, such as Mesen or bsnes.
 
 | ROM | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | Before (Japanese, Rev 1) | 2,097,152 | 16D71685 | b24eed23afede94fc1ecaced9f5b9b36 | 533fc018b897149f0b03d34646bfc9b9087380eb |
-| After (English) | 4,194,304 | 2B7E52AE | 7d8b3429d1230021c4b9a39672a81e08 | 515dc85afc179fb747894af7033f42eef9b6f326 |
+| After (English) | 4,194,304 | D837D490 | 2274a91e49bd9f0651f89af86697f493 | 40abe6439d4a1d5ef239361d99390c6be5c85201 |
 
 If your patched ROM has a new file name, rename the .srm to match it. Battery saves from the Japanese game load, but the
 player names saved there show wrongly.

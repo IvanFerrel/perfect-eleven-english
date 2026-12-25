@@ -1,76 +1,143 @@
-Jikkyou World Soccer - Perfect Eleven (English) v1.9.1
-Unofficial American English fan translation of Jikkyou World Soccer: Perfect Eleven (SNES, Konami, 1994).
+JIKKYOU WORLD SOCCER: PERFECT ELEVEN (Super Nintendo)
+English translation, version 1.9.1
 
-All on-screen text is in English: menus, messages, team descriptions, briefings, controls help, player names
-(ALL CAPS), the title logo, team-name plates, the cup bracket, referee names and the intro line. The announcer
-still speaks Japanese, with small English subtitles. To hide them, set SUBTITLES to OFF in OPTIONS, or SUBS to OFF in
-SOUND before a match; the save (.srm) remembers it.
+Konami's 1994 soccer game in American English, with subtitles for the
+Japanese announcer.
 
-CHANGES IN v1.9.1
-- Tactics: after you press L, the tactic in use (ALL ATTACK, ALL DEFEND, COUNTER, OFFSIDE) shows in yellow over your
-  player's name until it runs out.
-- Subtitles for throw-ins, corners, goal kicks and goals now come up as the announcer speaks, not after the banner.
-- Two shouts that had no subtitle now do.
-- Asian League ending: the players in the picture wear your team's colors with any team (non-Asian teams showed wrong
-  colors).
-- Save screen: saving over a slot no longer leaves garbage in its text when all three slots are in use.
 
-CHANGES IN v1.9
-- Small English subtitles for the Japanese announcer: coin toss, plays, goals, fouls and cards, penalties, score and
-  time, team names, and the 73 players he can name. A few sounds that could not be made out have none.
-- Subtitles ON/OFF: SUBTITLES in OPTIONS, SUBS in SOUND before a match.
-- The game's two secret codes are remembered in the battery save, and reaching the Special Game unlocks ALL STARS for
-  good (see SECRET CODES).
-- Smaller COMMENTARY BY MARKEY caption at the coin toss.
+HOW TO APPLY THE PATCH
+----------------------
+1. You need your own ROM:
+   Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc
+   (2 MB, no copier header). The patch does not include the game.
+2. Open Floating IPS and choose "Apply Patch", or use the RomPatcher.js
+   web page if you would rather not install anything.
+3. Pick perfect11_en_v1.9.1.bps, then the Japanese ROM, and save.
+4. Open the new file in an accurate emulator, such as Mesen or bsnes.
 
-HIGHLIGHTS
-- World Series standings show full English team names, 6 teams a page over 4 pages (the Japanese game fits 8 short
-  katakana names a page over 3; the long English names needed the room, as in the US version).
+Always patch the original Japanese ROM, not one already patched. If the
+patcher gives an error, your ROM is not the Rev 1 version described below.
 
-APPLYING THE PATCH
-Apply perfect11_en_v1.9.1.bps with any BPS patcher (Floating IPS / flips, beat, or Rom Patcher JS) to:
-  Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc   (No-Intro name, no copier header)
-  size   2097152 bytes
-  CRC32  16D71685
-  MD5    b24eed23afede94fc1ecaced9f5b9b36
-  SHA-1  533fc018b897149f0b03d34646bfc9b9087380eb
-Result (4 MB, expanded):
-  size   4194304 bytes
-  CRC32  D837D490
-  SHA-1  40abe6439d4a1d5ef239361d99390c6be5c85201
-The patcher refuses any other dump (the BPS file checks the source CRC32).
 
-TESTED IN
-Mesen (MesenCE) and the Mesen-S core in RetroArch; use an accurate emulator (Mesen or bsnes). Start the game from
-a cold boot (power on), not from a savestate made with an older version or the Japanese game.
+ROM INFORMATION
+---------------
+Original ROM (No-Intro):
+Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc
+  Size    2,097,152 bytes
+  CRC32   16D71685
+  MD5     b24eed23afede94fc1ecaced9f5b9b36
+  SHA-1   533fc018b897149f0b03d34646bfc9b9087380eb
+
+Patched ROM (version 1.9.1)
+  Size    4,194,304 bytes
+  CRC32   D837D490
+  MD5     2274a91e49bd9f0651f89af86697f493
+  SHA-1   40abe6439d4a1d5ef239361d99390c6be5c85201
+
+Patch format: BPS
+Game: Konami, 1994, Super Famicom
+
 
 SAVES
-A battery save (.srm) made with an earlier version of this patch keeps working: player names, training records
-and competition slots are stored the same way. If your patched ROM file has a new name, rename the .srm to the
-same name. Battery saves from the Japanese game load, but the player names saved there show wrongly.
+-----
+- Start the game from power on. Do not load save states made with the
+  Japanese game or with an older version of this patch.
+- Battery saves (.srm) made with an older version of this patch keep
+  working. If your patched ROM has a new file name, give the .srm the
+  same name.
+- Battery saves from the Japanese game load, but the player names saved
+  there show wrongly.
+
+
+WHAT IS TRANSLATED
+------------------
+- Menus, messages, team descriptions, training briefings, controls help
+  and the name editor
+- All 375 player names, the team names and the referee names
+- The title logo, the intro line and the cup bracket
+- The voices are still in Japanese, with small English subtitles: coin
+  toss, plays, goals, fouls and cards, penalties, score and time, team
+  names, and the 73 players the announcer can name
+
+
+WHAT IS NEW
+-----------
+- Subtitles ON/OFF: SUBTITLES in OPTIONS, or SUBS in SOUND before a
+  match. The battery save remembers your choice.
+- The tactic in use on screen: after you press L, ALL ATTACK, ALL DEFEND,
+  COUNTER or OFFSIDE shows in yellow over your player's name until it
+  runs out.
+- The secret codes are remembered in the battery save (see below).
+- Reaching the Special Game in the World Series unlocks ALL STARS for
+  good, with no code.
+- World Series standings with full team names, 6 teams a page over
+  4 pages.
+- A bug of the original game is fixed: in the Asian League ending, any
+  team that is not Asian came out with wrong colors, such as yellow skin
+  and red hair. Now the players wear your team's colors.
+
 
 SECRET CODES
-Both codes are the original game's own. Enter them with controller 2 on the title screen (PRESS START), before pressing
-Start. You have about 8 seconds; after a wrong button, begin the code again. A small message above PRESS START and the
-announcer's voice confirm it. Then press Start (controller 2 works too).
+------------
+Both codes are the original game's own. Enter them with controller 2 on
+the title screen (PRESS START), before pressing Start. You have about
+8 seconds; after a wrong button, begin the code again. A small message
+above PRESS START and the announcer's voice confirm it. Then press Start
+(controller 2 works too).
 
-This patch remembers the codes in the battery save (.srm), so you enter each one only once. ALL STARS stays unlocked.
-To switch top condition off, enter its code again: the message says TOP CONDITION OFF.
-- B, B, X, X, A, Y, A, Y, Right, Left, X
-  ALL STARS can be picked in Open Game and P.K., and the Asian League lets you pick any team. Reaching the Special
-  Game in the World Series unlocks this too.
-- Up, Up, Down, Down, Left, Right, Left, Right, B, A
-  Open Game only: every player on both teams is in top condition (all smiling faces in LINEUP).
+This patch remembers the codes in the battery save (.srm), so you enter
+each one only once.
+
+ALL STARS
+  B B X X A Y A Y Right Left X
+  ALL STARS can be picked in Open Game and P.K., and the Asian League
+  lets you pick any team. It stays unlocked.
+
+Top condition
+  Up Up Down Down Left Right Left Right B A
+  Open Game only: every player on both teams is in top condition (all
+  smiling faces in LINEUP). To switch it off, enter the code again: the
+  message says TOP CONDITION OFF.
+
 
 KNOWN ISSUES
+------------
 - Not tested on a real console.
-- The subtitles come from an automatic transcription of the voices; no Japanese speaker has checked them.
-- If you rename a player the announcer can name, he no longer says that name (as in the original game).
-- Some labels on fixed-width in-match screens are short forms (W/L/T, PTS +/-, LINEUP, Stoppage).
-- The scenario in-match header shows run-time digits right after the label (Score0-1, Time01:30).
+- A few sounds of the announcer that could not be made out have no
+  subtitle.
+- If you rename a player the announcer can name, he no longer says that
+  name, as in the original game.
+- Some labels on in-match screens are short forms (W/L/T, PTS +/-,
+  LINEUP, Stoppage).
+- In the scenarios, the numbers go right after the label (Score0-1,
+  Time01:30).
+
+
+VERSIONS
+--------
+1.9.1  Tactic in use on screen. Subtitles for throw-ins, corners, goal
+       kicks and goals come up as the announcer speaks, and two shouts
+       that had none now have one. Asian League ending colors fixed.
+       Saving over a slot no longer leaves garbage in its text when all
+       three slots are in use.
+1.9    First public version
+
 
 CREDITS
-Translation, tools and graphics: Ivan Ferrel, made with extensive AI assistance (Claude by Anthropic): translation drafts,
-reverse engineering, code and QA were done by AI agents and reviewed by the project owner.
-Jikkyou World Soccer: Perfect Eleven is (c) Konami. This is an unofficial fan work, not affiliated with Konami.
-No ROMs are distributed; do not share patched ROMs.
+-------
+Ivan Ferrel: idea, direction and playtesting.
+Made with the help of AI (Claude, by Anthropic): translation, hacking and
+tools. The subtitles come from an automatic transcription of the voices.
+No Japanese speaker has checked the translation or the subtitles.
+Tested in Mesen and in the Mesen-S core of RetroArch.
+
+https://github.com/IvanFerrel/perfect-eleven-english
+
+
+LEGAL NOTICE
+------------
+This is an unofficial fan project, free and non-commercial. It has no
+relation with Konami. All names and trademarks belong to their owners.
+The game is NOT included: you need your own copy. Please do not sell this
+patch, and do not share ROMs that are already patched.
+It comes with no guarantee. Use it at your own risk, on a copy.

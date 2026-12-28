@@ -62,14 +62,14 @@ win with.
 |---|---|
 | ![Wrong colors in the original](screenshots/25_league_ending_original.png) | ![Mexico's colors](screenshots/24_league_ending.png) |
 
-### Garbage instead of rain (v1.9.2)
+### Raining kana (v1.9.2)
 
 In the original game, if you finish a match, pick RAIN in STADIUM and start another one, the raindrops are not loaded for
-the coin toss: bits of letters and snowflakes fall instead. Now it rains as it should.
+the coin toss: Japanese characters (kana) rain all over the field instead. Now it rains as it should.
 
 | Original Japanese game | This patch |
 |---|---|
-| ![Garbage at the coin toss in the original](screenshots/26_rain_toss_original.png) | ![Rain at the coin toss](screenshots/27_rain_toss.png) |
+| ![Kana raining at the coin toss in the original](screenshots/26_rain_toss_original.png) | ![Rain at the coin toss](screenshots/27_rain_toss.png) |
 
 ### A line at the top after a goal (v1.9.2)
 

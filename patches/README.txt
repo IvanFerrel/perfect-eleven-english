@@ -1,5 +1,5 @@
 JIKKYOU WORLD SOCCER: PERFECT ELEVEN (Super Nintendo)
-English translation, version 1.9.1
+English translation, version 1.9.2
 
 Konami's 1994 soccer game in American English, with subtitles for the
 Japanese announcer.
@@ -12,7 +12,7 @@ HOW TO APPLY THE PATCH
    (2 MB, no copier header). The patch does not include the game.
 2. Open Floating IPS and choose "Apply Patch", or use the RomPatcher.js
    web page if you would rather not install anything.
-3. Pick perfect11_en_v1.9.1.bps, then the Japanese ROM, and save.
+3. Pick perfect11_en_v1.9.2.bps, then the Japanese ROM, and save.
 4. Open the new file in an accurate emulator, such as Mesen or bsnes.
 
 Always patch the original Japanese ROM, not one already patched. If the
@@ -28,11 +28,11 @@ Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc
   MD5     b24eed23afede94fc1ecaced9f5b9b36
   SHA-1   533fc018b897149f0b03d34646bfc9b9087380eb
 
-Patched ROM (version 1.9.1)
+Patched ROM (version 1.9.2)
   Size    4,194,304 bytes
-  CRC32   D837D490
-  MD5     2274a91e49bd9f0651f89af86697f493
-  SHA-1   40abe6439d4a1d5ef239361d99390c6be5c85201
+  CRC32   ED5DF56E
+  MD5     d09b9211ca6feab53a795df5b676d496
+  SHA-1   9a80197833534db3195cce5dbd49b1d15bf4ab0e
 
 Patch format: BPS
 Game: Konami, 1994, Super Famicom
@@ -72,9 +72,14 @@ WHAT IS NEW
   good, with no code.
 - World Series standings with full team names, 6 teams a page over
   4 pages.
-- A bug of the original game is fixed: in the Asian League ending, any
-  team that is not Asian came out with wrong colors, such as yellow skin
-  and red hair. Now the players wear your team's colors.
+- Three bugs of the original game are fixed:
+  * Asian League ending: any team that is not Asian came out with wrong
+    colors, such as yellow skin and red hair. Now the players wear your
+    team's colors.
+  * Coin toss in the rain: if you had already played a match and then
+    picked RAIN in STADIUM, bits of letters fell instead of raindrops.
+  * After a goal, a thin gray line stayed at the top of the screen for a
+    moment.
 
 
 SECRET CODES
@@ -115,6 +120,12 @@ KNOWN ISSUES
 
 VERSIONS
 --------
+1.9.2  Two more bugs of the original game fixed: garbage instead of
+       raindrops at the coin toss, and a gray line at the top after a
+       goal. Subtitles that were missing in rain and snow replays and
+       under VICTORY!! now show. No more one-frame flicker in rain and
+       snow when a subtitle comes or goes. Long lines take two rows, so
+       they no longer touch the clock.
 1.9.1  Tactic in use on screen. Subtitles for throw-ins, corners, goal
        kicks and goals come up as the announcer speaks, and two shouts
        that had none now have one. Asian League ending colors fixed.

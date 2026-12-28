@@ -49,7 +49,9 @@ Small extras that the original game does not have:
 | **Tactic in use** | |
 | ![All Attack label](screenshots/23_tactic_label.png) | |
 
-## Konami's bug, fixed
+## Konami's bugs, fixed
+
+### Asian League ending
 
 The original game has a bug in the Asian League ending. A secret code lets any team play the league, but the ending
 picture only has colors for the six Asian teams. Win with any other team and the players come out with wrong colors, such
@@ -60,19 +62,33 @@ win with.
 |---|---|
 | ![Wrong colors in the original](screenshots/25_league_ending_original.png) | ![Mexico's colors](screenshots/24_league_ending.png) |
 
+### Garbage instead of rain (v1.9.2)
+
+In the original game, if you finish a match, pick RAIN in STADIUM and start another one, the raindrops are not loaded for
+the coin toss: bits of letters and snowflakes fall instead. Now it rains as it should.
+
+| Original Japanese game | This patch |
+|---|---|
+| ![Garbage at the coin toss in the original](screenshots/26_rain_toss_original.png) | ![Rain at the coin toss](screenshots/27_rain_toss.png) |
+
+### A line at the top after a goal (v1.9.2)
+
+When the score slides off the screen after a goal, the original game leaves a thin gray line at the top for a moment.
+Now it is gone.
+
 ## Download and patching
 
 Download the zip from [Releases](../../releases) or take the files from the `patches` folder. No game is provided.
 
 1. You need `Jikkyou World Soccer - Perfect Eleven (Japan) (Rev 1).sfc` (No-Intro, no copier header).
-2. Apply `perfect11_en_v1.9.1.bps` with Floating IPS (flips), beat or Rom Patcher JS. Always patch the original Japanese
+2. Apply `perfect11_en_v1.9.2.bps` with Floating IPS (flips), beat or Rom Patcher JS. Always patch the original Japanese
    ROM, not one already patched.
 3. Use an accurate emulator, such as Mesen or bsnes.
 
 | ROM | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | Before (Japanese, Rev 1) | 2,097,152 | 16D71685 | b24eed23afede94fc1ecaced9f5b9b36 | 533fc018b897149f0b03d34646bfc9b9087380eb |
-| After (English) | 4,194,304 | D837D490 | 2274a91e49bd9f0651f89af86697f493 | 40abe6439d4a1d5ef239361d99390c6be5c85201 |
+| After (English) | 4,194,304 | ED5DF56E | d09b9211ca6feab53a795df5b676d496 | 9a80197833534db3195cce5dbd49b1d15bf4ab0e |
 
 If your patched ROM has a new file name, rename the .srm to match it. Battery saves from the Japanese game load, but the
 player names saved there show wrongly.
